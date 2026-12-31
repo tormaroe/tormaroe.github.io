@@ -3,222 +3,240 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Torbjørn Marø</title>
-    <meta name="description" content="Personal home page and portfolio of Torbjørn Marø, software developer and creator.">
-    
-    <!-- Google Fonts -->
+    <title>Torbjørn Marø — Software Craftsman</title>
+    <meta name="description" content="Personal home page and portfolio of Torbjørn Marø, software craftsman, AI tinkerer, and creator.">
+
+    <!-- Google Fonts: Playful 90s comic display + crisp readable body -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Custom Stylesheet -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Luckiest+Guy&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
     <link rel="stylesheet" href="index.css">
-    
-    <!-- Favicon placeholder (inline SVG) -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23d61f26%22/><text x=%2250%22 y=%2274%22 font-size=%2268%22 text-anchor=%22middle%22 fill=%22%23ffea00%22 font-family=%22sans-serif%22 font-weight=%22900%22>T</text></svg>">
 </head>
 <body>
-    <div class="page-container">
-        <!-- Main Column Wrapper -->
-        <main class="content-column">
-            
-            <!-- Banner Image Section -->
-            <header class="banner-section animate-fade-in">
-                <div class="banner-wrapper">
-                    <img src="images/banner.jpg" alt="Steampunk workstation banner" class="banner-img" />
-                    <div class="banner-overlay"></div>
-                </div>
-            </header>
+    <div class="zine-stage">
+        <!-- TOP HERO BAND: Full-body waving avatar (top-left) + Speech Bubble & Links -->
+        <header class="hero-band">
+            <div class="avatar-column">
+                <img
+                    src="images/torbjorn-avatar.png"
+                    alt="Cartoon illustration of Torbjørn Marø waving hello"
+                    class="hero-avatar sticker-art"
+                />
+            </div>
 
-            <!-- Profile Info Section -->
-            <section class="profile-section animate-fade-in" style="animation-delay: 0.1s;">
-                <div class="profile-header">
-                    <h1 id="main-title" class="profile-name">Torbjørn Marø</h1>
-                    <p class="profile-title">Software Craftsman</p>
+            <div class="intro-column">
+                <div class="masthead">
+                    <h1 id="main-title" class="hero-name">Torbjørn Marø</h1>
+                    <div class="masthead-right">
+                        <span class="tagline-pill">Software Craftsman • Coding since 1999</span>
+                        <nav class="social-row" aria-label="Social links">
+                            <a href="https://github.com/tormaroe" target="_blank" rel="noopener" class="social-btn" id="github-link">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
+                                </svg>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/tormaroe/" target="_blank" rel="noopener" class="social-btn" id="linkedin-link">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                                <span>LinkedIn</span>
+                            </a>
+                        </nav>
+                    </div>
                 </div>
-                
-                <div class="profile-bio card">
-                    <p>
-                        I am Torbjørn, a passionate developer of software since 1999, and currently working as a consultant at <a href="https://www.bouvet.no" target="_blank" rel="noopener">Bouvet</a>. 
-                        What exites me at the moment is working in a well functioning team, crafting a useful product for our customer, and discovering how to best utilize AI to deliver higher quality software efficiently.
+
+                <!-- Comic Speech Bubble -->
+                <div class="speech-bubble" role="region" aria-label="About Torbjørn">
+                    <p class="bubble-lead">
+                        <strong>Hey! Welcome to my corner of the web.</strong>
+                        I've been crafting software since 1999 and currently consult at
+                        <a href="https://www.bouvet.no" target="_blank" rel="noopener">Bouvet</a>.
+                        Right now I'm energized by great teams, useful products, and figuring out how to wield AI to ship higher-quality software faster.
                     </p>
-                    <p>
-                        I am an allrounder, but have an affinity for programming languages - while .NET/C# is my workhorse, I have dabbled in a variety of languages over the years, including Ruby, Clojure, Common Lisp, Erlang, F#, Go, and more.
-                    </p>
-                    <p>
-                        Other skills I should probably mention:
-                    </p>
-                    <ul class="skills-list">
-                        <li>Agile software development - built into my DNA at this point</li>
-                        <li>Team and performance coaching - have formal training in this area</li>
-                        <li>System architecture and design - especially of high availability and high throughput systems</li>
-                    </ul>
-                    <p>
-                        Sectors I have worked in include direct marketing, e-learning, contract management, mobile communications, mobile payment, 
-                        and technical information management for oil and gas.
-                    </p>
+                    <div class="trait-groups" aria-label="Skills and personal interests">
+                        <ul class="trait-chips" aria-label="Work and craft">
+                            <li class="chip-work">Agile DNA</li>
+                            <li class="chip-work">Team &amp; Performance Coaching</li>
+                            <li class="chip-work">High-Availability Architecture</li>
+                            <li class="chip-work">Programming Language Nerd</li>
+                            <li class="chip-work">AI</li>
+                        </ul>
+                        <ul class="trait-chips" aria-label="Personal interests">
+                            <li class="chip-life">Heavy Metal</li>
+                            <li class="chip-life">Sci-Fi</li>
+                            <li class="chip-life">Gaming</li>
+                            <li class="chip-life">Health &amp; Training</li>
+                            <li class="chip-life">Drawing</li>
+                            <li class="chip-life">Husband &amp; Father</li>
+                        </ul>
+                    </div>
                 </div>
-            </section>
+            </div>
+        </header>
 
-            <!-- Projects Section -->
-            <section class="projects-section animate-fade-in" style="animation-delay: 0.2s;">
-                <h2 class="section-title">Projects & Creations</h2>
-                
-                <div class="projects-stack">
-                    <!-- Project 1 -->
-                    <article class="project-card card">
-                        <div class="project-content">
-                            <div class="project-header">
-                                <h3 class="project-name">Ragnar</h3>
-                                <span class="project-badge">Active</span>
-                            </div>
-                            <p class="project-description">
-                                Ragnar is a programming language I am building through vibecoding and experimentation. It is based on Rebol, but hosted on the .NET runtime. I plan to use it as a go-to scripting language.
-                            </p>
-                            <div class="project-links">
-                                <a href="https://tormaroe.github.io/ragnar" target="_blank" rel="noopener" class="project-link">
-                                    <span>View homepage
-                                    </span>
-                                    <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-visual">
-                            <img src="images/ragnar-logo-small.png" alt="Ragnar Logo" class="project-image" />
-                        </div>
-                    </article>
-
-                    <!-- Project 2 -->
-                    <article class="project-card card">
-                        <div class="project-content">
-                            <div class="project-header">
-                                <h3 class="project-name">Ropy</h3>
-                                <span class="project-badge">Fun project</span>
-                            </div>
-                            <p class="project-description">
-                                Ropy is a strange and interesting programming language I created as a side project. Esoteric, stack-based, and with source code that can flow in any direction. 
-                                Its special syntax required a unique editor, which was even more fun to build. Try the online Ropy IDE today! 
-                            </p>
-                            <div class="project-links">
-                                <a href="https://tormaroe.github.io/ropy-ide/" target="_blank" rel="noopener" class="project-link">
-                                    <span>Online Ropy IDE</span>
-                                    <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                                </a>
-                                <a href="https://github.com/tormaroe/ropy" target="_blank" rel="noopener" class="project-link">
-                                    <span>Ropy Repository</span>
-                                    <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                                </a>
-                                <a href="https://github.com/tormaroe/ropy-ide" target="_blank" rel="noopener" class="project-link">
-                                    <span>Ropy IDE Repository</span>
-                                    <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-visual">
-                            <img src="images/ropy.png" alt="Ropy Logo" class="project-image" />
-                        </div>
-                    </article>
-                    
-                    <!-- Project 3 -->
-                    <article class="project-card card">
-                        <div class="project-content">
-                            <div class="project-header">
-                                <h3 class="project-name">Programmeringsbloggen</h3>
-                                <span class="project-badge">Blog archive</span>
-                            </div>
-                            <p class="project-description">
-                                A collection of my 700 plus blog posts about programming and software development for Norwegian readers, formerly hosted at programmeringsbloggen.no.
-                            </p>
-                            <div class="project-links">
-                                <a href="https://tormaroe.github.io/blog/" target="_blank" rel="noopener" class="project-link">
-                                    <span>View blog
-                                    </span>
-                                    <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-visual">
-                            <img src="images/computer.png" alt="Programmeringsbloggen" class="project-image" />
-                        </div>
-                    </article>
-                    
-                    <!-- Project 4 -->
-                    <article class="project-card card">
-                        <div class="project-content">
-                            <div class="project-header">
-                                <h3 class="project-name">Tobben Font</h3>
-                                <span class="project-badge">Font project</span>
-                            </div>
-                            <p class="project-description">
-                                A handmade display font compiled from physical ink-on-paper handwriting using an open-source Python computer vision and typography pipeline. Vectorizes raw contours, aligns them to a semantic baseline, and generates installable TrueType and Web fonts.
-                            </p>
-                            <div class="project-links">
-                                <a href="https://github.com/tormaroe/tobben-font" target="_blank" rel="noopener" class="project-link">
-                                    <span>Tobben Font Repository</span>
-                                    <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-visual">
-                            <img src="images/tobben-font.png" alt="Tobben Font" class="project-image" />
-                        </div>
-                    </article>
-
-                    <!-- Project 5 -->
-                    <article class="project-card card">
-                        <div class="project-content">
-                            <div class="project-header">
-                                <h3 class="project-name">Gravity battle two player game</h3>
-                                <span class="project-badge">Fun project</span>
-                            </div>
-                            <p class="project-description">
-                                A physics-based cave flyer game inspired by the classic Amiga game Gravity Force, built with the LÖVE (Love2D) engine in Lua. Developed for fun with the assistance of Antigravity.
-                            </p>
-                            <div class="project-links">
-                                <a href="https://github.com/tormaroe/gravity-game" target="_blank" rel="noopener" class="project-link">
-                                    <span>Gravity Game Repository</span>
-                                    <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-visual">
-                            <img src="images/gravity-game.png" alt="Gravity battle two player game" class="project-image" />
-                        </div>
-                    </article>
-
+        <!-- MIDDLE FEATURE BOX: AiBox Personal AI Server & Robot Companions -->
+        <section class="aibox-band" aria-label="AiBox Personal AI Setup">
+            <div class="aibox-info">
+                <div class="aibox-title-row">
+                    <h2 class="aibox-heading">AiBox</h2>
+                    <span class="aibox-pill">Personal AI Server</span>
                 </div>
-            </section>
+                <p class="aibox-desc">
+                    My always-on personal AI playground running on a repurposed Chromebox—connected to Telegram, Notion, and local tools.
+                    An open-ended lab where I experiment with autonomous agents and everyday AI companions, and keep adding whatever sparks curiosity next.
+                </p>
+            </div>
 
-            <!-- Social Links Section -->
-            <section class="socials-section animate-fade-in" style="animation-delay: 0.3s;">
-                <h2 class="section-title">Get in Touch</h2>
-                <div class="social-badges">
-                    <!-- GitHub -->
-                    <a href="https://github.com/tormaroe" target="_blank" rel="noopener" class="social-badge" id="github-link">
-                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
-                        </svg>
-                        <span>GitHub</span>
-                    </a>
-                    
-                    <!-- LinkedIn -->
-                    <a href="https://www.linkedin.com/in/tormaroe/" target="_blank" rel="noopener" class="social-badge" id="linkedin-link">
-                        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                        </svg>
-                        <span>LinkedIn</span>
-                    </a>
+            <div class="aibox-bots" aria-label="AiBox AI companions">
+                <div class="bot-item">
+                    <img src="images/bot-chief.png" alt="Chief of Staff AI robot companion" class="bot-art sticker-art" />
+                    <span class="bot-name">Chief of Staff</span>
+                    <span class="bot-role">Daily assistant &amp; triage</span>
                 </div>
-            </section>
+                <div class="bot-item">
+                    <img src="images/bot-health.png" alt="Health AI robot companion lifting kettlebell" class="bot-art sticker-art" />
+                    <span class="bot-name">Health</span>
+                    <span class="bot-role">Training &amp; recovery</span>
+                </div>
+                <div class="bot-item">
+                    <img src="images/bot-economy.png" alt="Economy AI robot companion with chart and piggy bank" class="bot-art sticker-art" />
+                    <span class="bot-name">Economy</span>
+                    <span class="bot-role">Budget &amp; optimization</span>
+                </div>
+                <div class="bot-item">
+                    <img src="images/bot-fpl.png" alt="Games AI robot companion" class="bot-art sticker-art" />
+                    <span class="bot-name">Games</span>
+                    <span class="bot-role">Gaming companion</span>
+                </div>
+                <div class="bot-item">
+                    <img src="images/bot-bread.png" alt="Hobbies AI robot companion holding sourdough loaf" class="bot-art sticker-art" />
+                    <span class="bot-name">Hobbies</span>
+                    <span class="bot-role">Baking &amp; side quests</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOTTOM SPREAD: Selected Project Highlights -->
+        <main class="projects-band" aria-label="Selected Highlights">
+            <div class="band-heading-row">
+                <h2 class="band-heading">Selected Highlights</h2>
+                <a href="https://github.com/tormaroe" target="_blank" rel="noopener" class="band-note">A few samples — more on GitHub &rarr;</a>
+            </div>
+
+            <div class="projects-grid">
+                <!-- 1. Ragnar -->
+                <article class="project-tile tile-tilt-1">
+                    <div class="tile-art-wrap">
+                        <img src="images/icon-ragnar.png" alt="Ragnar cartoon Viking terminal helmet" class="tile-art sticker-art" />
+                    </div>
+                    <div class="tile-body">
+                        <div class="tile-head">
+                            <h3 class="tile-title">Ragnar</h3>
+                            <span class="tile-badge badge-active">Active</span>
+                        </div>
+                        <p class="tile-desc">
+                            A Rebol-inspired scripting language hosted on .NET, built through vibecoding and experimentation.
+                        </p>
+                        <div class="tile-links">
+                            <a href="https://tormaroe.github.io/ragnar" target="_blank" rel="noopener" class="tile-link">Homepage &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. Ropy -->
+                <article class="project-tile tile-tilt-2">
+                    <div class="tile-art-wrap">
+                        <img src="images/icon-ropy.png" alt="Ropy cartoon 2D directional rope knot" class="tile-art sticker-art" />
+                    </div>
+                    <div class="tile-body">
+                        <div class="tile-head">
+                            <h3 class="tile-title">Ropy</h3>
+                            <span class="tile-badge">Esoteric</span>
+                        </div>
+                        <p class="tile-desc">
+                            Stack-based 2D language where code flows in any direction—complete with its own custom online IDE.
+                        </p>
+                        <div class="tile-links">
+                            <a href="https://tormaroe.github.io/ropy-ide/" target="_blank" rel="noopener" class="tile-link">Online IDE &rarr;</a>
+                            <a href="https://github.com/tormaroe/ropy" target="_blank" rel="noopener" class="tile-link">Lang &rarr;</a>
+                            <a href="https://github.com/tormaroe/ropy-ide" target="_blank" rel="noopener" class="tile-link">IDE &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. Programmeringsbloggen -->
+                <article class="project-tile tile-tilt-3">
+                    <div class="tile-art-wrap">
+                        <img src="images/icon-blog.png" alt="Programmeringsbloggen retro CRT computer" class="tile-art sticker-art" />
+                    </div>
+                    <div class="tile-body">
+                        <div class="tile-head">
+                            <h3 class="tile-title">Blog Archive</h3>
+                            <span class="tile-badge">700+ Posts</span>
+                        </div>
+                        <p class="tile-desc">
+                            Programmeringsbloggen: over 700 Norwegian posts on software development and programming.
+                        </p>
+                        <div class="tile-links">
+                            <a href="https://tormaroe.github.io/blog/" target="_blank" rel="noopener" class="tile-link">Read Archive &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. Tobben Font -->
+                <article class="project-tile tile-tilt-4">
+                    <div class="tile-art-wrap">
+                        <img src="images/icon-font.png" alt="Tobben Font cartoon fountain pen and sketchbook" class="tile-art sticker-art" />
+                    </div>
+                    <div class="tile-body">
+                        <div class="tile-head">
+                            <h3 class="tile-title">Tobben Font</h3>
+                            <span class="tile-badge">Typography</span>
+                        </div>
+                        <p class="tile-desc">
+                            Handmade ink-on-paper handwriting compiled into TrueType &amp; Web fonts via a Python CV pipeline.
+                        </p>
+                        <div class="tile-links">
+                            <a href="https://github.com/tormaroe/tobben-font" target="_blank" rel="noopener" class="tile-link">GitHub Repo &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. Gravity Battle -->
+                <article class="project-tile tile-tilt-5">
+                    <div class="tile-art-wrap">
+                        <img src="images/icon-gravity.png" alt="Gravity Battle retro spaceships dogfighting" class="tile-art sticker-art" />
+                    </div>
+                    <div class="tile-body">
+                        <div class="tile-head">
+                            <h3 class="tile-title">Gravity Battle</h3>
+                            <span class="tile-badge">2P Game</span>
+                        </div>
+                        <p class="tile-desc">
+                            Amiga <em>Gravity Force</em>–inspired physics cave flyer built in Lua with LÖVE (Love2D) &amp; Antigravity.
+                        </p>
+                        <div class="tile-links">
+                            <a href="https://github.com/tormaroe/gravity-game" target="_blank" rel="noopener" class="tile-link">GitHub Repo &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
         </main>
 
-        <!-- Footer Section -->
-        <footer class="footer-section animate-fade-in" style="animation-delay: 0.4s;">
-            <p>&copy; <span id="current-year">2026</span> Torbjørn Marø.</p>
+        <!-- Minimal 90s footer -->
+        <footer class="zine-footer">
+            <span>&copy; <span id="current-year">2026</span> Torbjørn Marø</span>
+            <span class="footer-dot" aria-hidden="true">&bull;</span>
+            <span>Best viewed with curiosity &amp; loud colors</span>
         </footer>
     </div>
 
-    <!-- Minimal script to set the current year dynamically -->
     <script>
         document.getElementById('current-year').textContent = new Date().getFullYear();
     </script>
