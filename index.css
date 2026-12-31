@@ -402,6 +402,22 @@ body {
   line-height: 1.2;
 }
 
+.ai-tools-line {
+  text-align: center;
+  margin-top: calc(clamp(0.95rem, 1.9vh, 1.45rem) * -0.45);
+  font-family: var(--font-fun);
+  font-weight: 500;
+  font-size: clamp(0.84rem, 0.96vw, 0.92rem);
+  color: var(--yellow-soft);
+  text-shadow: 1.5px 1.5px 0 var(--ink);
+  line-height: 1.35;
+}
+
+.ai-tools-line strong {
+  color: var(--yellow);
+  font-weight: 700;
+}
+
 /* --- 3. BOTTOM SPREAD: Selected Highlights (5-Column Comic Grid) --- */
 .projects-band {
   display: flex;
