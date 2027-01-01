@@ -350,12 +350,14 @@ body {
   align-items: center;
   text-align: center;
   gap: 0.2rem;
-  cursor: default;
+  cursor: pointer;
   transition: transform 0.22s cubic-bezier(0.2, 0.9, 0.3, 1.3);
 }
 
-.bot-item:hover {
+.bot-item:hover,
+.bot-item.is-open {
   transform: translateY(-6px) scale(1.06);
+  z-index: 30;
 }
 
 .bot-art {
@@ -589,6 +591,124 @@ body {
   background: #ffffff;
   transform: translate(-1.5px, -1.5px);
   box-shadow: 3.5px 3.5px 0 var(--ink);
+}
+
+/* --- COMIC HOVER / TAP SPEECH BUBBLES --- */
+.avatar-wrap {
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  cursor: pointer;
+  outline: none;
+}
+
+.has-callout {
+  position: relative;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.trait-chips li.has-callout {
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.trait-chips li.has-callout:hover,
+.trait-chips li.has-callout.is-open,
+.trait-chips li.has-callout:focus-visible {
+  transform: translate(-1.5px, -1.5px);
+  box-shadow: 3.5px 3.5px 0 var(--ink);
+  z-index: 35;
+  outline: none;
+}
+
+.comic-callout {
+  --shift-x: 0px;
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 12px);
+  transform: translateX(calc(-50% + var(--shift-x))) translateY(6px) scale(0.94);
+  width: max-content;
+  max-width: min(270px, calc(100vw - 24px));
+  background: var(--paper);
+  color: var(--paper-text);
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.38;
+  text-align: left;
+  white-space: normal;
+  padding: 0.58rem 0.78rem;
+  border: 2.5px solid var(--ink);
+  border-radius: 14px;
+  box-shadow: 3.5px 3.5px 0 var(--ink);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 60;
+  transition:
+    opacity 0.16s ease,
+    transform 0.2s cubic-bezier(0.2, 0.95, 0.3, 1.28),
+    visibility 0.16s ease;
+}
+
+/* Comic bubble pointer tail (always stays centered on the trigger even when bubble clamps!) */
+.comic-callout::before,
+.comic-callout::after {
+  content: "";
+  position: absolute;
+  left: calc(50% - var(--shift-x));
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+}
+
+.comic-callout::before {
+  bottom: -11px;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 11px solid var(--ink);
+}
+
+.comic-callout::after {
+  bottom: -7px;
+  border-left: 5.5px solid transparent;
+  border-right: 5.5px solid transparent;
+  border-top: 8px solid var(--paper);
+}
+
+/* Compact "Heisann!" bubble for main avatar */
+.comic-callout.callout-mini {
+  bottom: calc(100% - 14px);
+  width: auto;
+  padding: 0.48rem 0.98rem;
+  font-family: var(--font-fun);
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: var(--ink);
+  background: var(--paper);
+  text-align: center;
+  border-radius: 999px;
+}
+
+/* Show on hover (desktop pointers), keyboard focus, or tap (.is-open) */
+@media (hover: hover) {
+  .has-callout:hover > .comic-callout {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(calc(-50% + var(--shift-x))) translateY(0) scale(1);
+  }
+}
+
+.has-callout:focus-visible > .comic-callout,
+.has-callout.is-open > .comic-callout {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(calc(-50% + var(--shift-x))) translateY(0) scale(1);
+}
+
+/* Prevent scaled bot-item from shrinking/blurring its own bubble text */
+.bot-item.has-callout > .comic-callout {
+  bottom: calc(100% + 8px);
 }
 
 /* --- FOOTER --- */

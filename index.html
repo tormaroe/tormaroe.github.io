@@ -35,11 +35,14 @@
         <!-- TOP HERO BAND: Full-body waving avatar (top-left) + Speech Bubble & Links -->
         <header class="hero-band">
             <div class="avatar-column">
-                <img
-                    src="images/torbjorn-avatar.png"
-                    alt="Cartoon illustration of Torbjørn Marø waving hello"
-                    class="hero-avatar sticker-art"
-                />
+                <div class="avatar-wrap has-callout" tabindex="0" role="button" aria-label="Torbjørn Marø says Heisann!">
+                    <img
+                        src="images/torbjorn-avatar.png"
+                        alt="Cartoon illustration of Torbjørn Marø waving hello"
+                        class="hero-avatar sticker-art"
+                    />
+                    <span class="comic-callout callout-mini" role="tooltip">Heisann!</span>
+                </div>
             </div>
 
             <div class="intro-column">
@@ -74,19 +77,52 @@
                     </p>
                     <div class="trait-groups" aria-label="Skills and personal interests">
                         <ul class="trait-chips" aria-label="Work and craft">
-                            <li class="chip-work">Agile DNA</li>
-                            <li class="chip-work">Team &amp; Performance Coaching</li>
-                            <li class="chip-work">High-Availability Architecture</li>
-                            <li class="chip-work">Programming Language Nerd</li>
-                            <li class="chip-work">AI</li>
+                            <li class="chip-work has-callout" tabindex="0" role="button">
+                                Agile DNA
+                                <span class="comic-callout" role="tooltip">Small feedback loops, empowered teams, and shipping real value over heavy process.</span>
+                            </li>
+                            <li class="chip-work has-callout" tabindex="0" role="button">
+                                Team &amp; Performance Coaching
+                                <span class="comic-callout" role="tooltip">Helping teams reflect to find their flow, trust, fun, and sustainable high performance.</span>
+                            </li>
+                            <li class="chip-work has-callout" tabindex="0" role="button">
+                                High-Availability Architecture
+                                <span class="comic-callout" role="tooltip">Designing resilient systems that stay up when it matters most — without unnecessary complexity.</span>
+                            </li>
+                            <li class="chip-work has-callout" tabindex="0" role="button">
+                                Programming Language Nerd
+                                <span class="comic-callout" role="tooltip">Even if AI writes most of my code these days, programming languages remain a lifelong passion — I've explored and coded in more than 50 of them.</span>
+                            </li>
+                            <li class="chip-work has-callout" tabindex="0" role="button">
+                                AI
+                                <span class="comic-callout" role="tooltip">Greetings, humans! The future has begun..</span>
+                            </li>
                         </ul>
                         <ul class="trait-chips" aria-label="Personal interests">
-                            <li class="chip-life">Heavy Metal</li>
-                            <li class="chip-life">Sci-Fi</li>
-                            <li class="chip-life">Gaming</li>
-                            <li class="chip-life">Health &amp; Training</li>
-                            <li class="chip-life">Drawing</li>
-                            <li class="chip-life">Husband &amp; Father</li>
+                            <li class="chip-life has-callout" tabindex="0" role="button">
+                                Heavy Metal
+                                <span class="comic-callout" role="tooltip">Leprous, Jinjer, Mastodon, Rivers of Nihil, Lamb of God, Clutch — plus plenty of 80s hair metal and 90s grunge.</span>
+                            </li>
+                            <li class="chip-life has-callout" tabindex="0" role="button">
+                                Sci-Fi
+                                <span class="comic-callout" role="tooltip">Hard to name just a few: Star Wars, Peter F. Hamilton, Alastair Reynolds, Asimov, Greg Egan, and Douglas Adams.</span>
+                            </li>
+                            <li class="chip-life has-callout" tabindex="0" role="button">
+                                Gaming
+                                <span class="comic-callout" role="tooltip">The last 15 years in three games: Hearthstone, World of Warships, and my current go-to, Rainbow Six Siege.</span>
+                            </li>
+                            <li class="chip-life has-callout" tabindex="0" role="button">
+                                Health &amp; Training
+                                <span class="comic-callout" role="tooltip">Daily 15-minute micro-doses of strength, mobility, and walks — quietly building the best shape of my life.</span>
+                            </li>
+                            <li class="chip-life has-callout" tabindex="0" role="button">
+                                Drawing
+                                <span class="comic-callout" role="tooltip">Loved drawing my whole life. Zero formal skills, questionable technique, and barely enough raw talent to keep me going.</span>
+                            </li>
+                            <li class="chip-life has-callout" tabindex="0" role="button">
+                                Husband &amp; Father
+                                <span class="comic-callout" role="tooltip">My favorite role of all — everything else comes second.</span>
+                            </li>
                         </ul>
                     </div>
                 </div>
@@ -107,30 +143,35 @@
             </div>
 
             <div class="aibox-bots" aria-label="AiBox AI companions">
-                <div class="bot-item">
+                <div class="bot-item has-callout" tabindex="0" role="button">
                     <img src="images/bot-chief.png" alt="Chief of Staff AI robot companion" class="bot-art sticker-art" />
                     <span class="bot-name">Chief of Staff</span>
                     <span class="bot-role">Daily assistant &amp; triage</span>
+                    <span class="comic-callout" role="tooltip">I help Torbjørn stay ahead of his day — triaging emails, tracking reminders, curating news, and nudging him before things slip.</span>
                 </div>
-                <div class="bot-item">
+                <div class="bot-item has-callout" tabindex="0" role="button">
                     <img src="images/bot-health.png" alt="Health AI robot companion lifting kettlebell" class="bot-art sticker-art" />
                     <span class="bot-name">Health</span>
                     <span class="bot-role">Training &amp; recovery</span>
+                    <span class="comic-callout" role="tooltip">I help Torbjørn train smarter with daily micro-doses, wearable recovery trends, and keeping his joints happy.</span>
                 </div>
-                <div class="bot-item">
+                <div class="bot-item has-callout" tabindex="0" role="button">
                     <img src="images/bot-economy.png" alt="Economy AI robot companion with chart and piggy bank" class="bot-art sticker-art" />
                     <span class="bot-name">Economy</span>
                     <span class="bot-role">Budget &amp; optimization</span>
+                    <span class="comic-callout" role="tooltip">I help Torbjørn keep household finances sharp — tracking cashflow, fixed costs, and spotting smart optimizations.</span>
                 </div>
-                <div class="bot-item">
+                <div class="bot-item has-callout" tabindex="0" role="button">
                     <img src="images/bot-fpl.png" alt="Games AI robot companion" class="bot-art sticker-art" />
                     <span class="bot-name">Games</span>
                     <span class="bot-role">Gaming companion</span>
+                    <span class="comic-callout" role="tooltip">I help Torbjørn chase glory in Fantasy Premier League and geek out over game strategy and side quests.</span>
                 </div>
-                <div class="bot-item">
+                <div class="bot-item has-callout" tabindex="0" role="button">
                     <img src="images/bot-bread.png" alt="Hobbies AI robot companion holding sourdough loaf" class="bot-art sticker-art" />
                     <span class="bot-name">Hobbies</span>
                     <span class="bot-role">Baking &amp; side quests</span>
+                    <span class="comic-callout" role="tooltip">I help Torbjørn with everything from sourdough baking to sci-fi worldbuilding and random late-night ideas.</span>
                 </div>
             </div>
         </section>
@@ -256,6 +297,64 @@
 
     <script>
         document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Comic hover/tap callout bubbles with smart viewport edge-clamping
+        (function () {
+            const triggers = Array.from(document.querySelectorAll('.has-callout'));
+
+            function clampCallout(trigger) {
+                const bubble = trigger.querySelector('.comic-callout');
+                if (!bubble) return;
+                bubble.style.setProperty('--shift-x', '0px');
+                const rect = bubble.getBoundingClientRect();
+                const pad = 12;
+                let shift = 0;
+                if (rect.left < pad) {
+                    shift = pad - rect.left;
+                } else if (rect.right > window.innerWidth - pad) {
+                    shift = (window.innerWidth - pad) - rect.right;
+                }
+                bubble.style.setProperty('--shift-x', shift + 'px');
+            }
+
+            function closeAll(except) {
+                triggers.forEach((el) => {
+                    if (el !== except) el.classList.remove('is-open');
+                });
+            }
+
+            triggers.forEach((trigger) => {
+                trigger.addEventListener('mouseenter', () => clampCallout(trigger));
+                trigger.addEventListener('focus', () => clampCallout(trigger));
+                trigger.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const willOpen = !trigger.classList.contains('is-open');
+                    closeAll(trigger);
+                    if (willOpen) {
+                        trigger.classList.add('is-open');
+                        clampCallout(trigger);
+                    } else {
+                        trigger.classList.remove('is-open');
+                    }
+                });
+                trigger.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        trigger.click();
+                    }
+                });
+            });
+
+            document.addEventListener('click', () => closeAll(null));
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') closeAll(null);
+            });
+            window.addEventListener('resize', () => {
+                triggers.forEach((el) => {
+                    if (el.classList.contains('is-open')) clampCallout(el);
+                });
+            });
+        })();
     </script>
 </body>
 </html>
