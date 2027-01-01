@@ -298,25 +298,8 @@ body {
 .aibox-title-row {
   display: flex;
   align-items: center;
-  gap: 0.72rem;
-}
-
-.aibox-title-stack {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.28rem;
-}
-
-.aibox-chromebox {
-  width: 60px;
-  height: auto;
-  flex-shrink: 0;
-  transition: transform 0.22s cubic-bezier(0.2, 0.9, 0.3, 1.3);
-}
-
-.aibox-chromebox:hover {
-  transform: rotate(-6deg) scale(1.08);
+  gap: 0.65rem;
+  flex-wrap: wrap;
 }
 
 .aibox-heading {
@@ -811,17 +794,6 @@ body {
   font-size: 0.82rem;
   color: var(--yellow-soft);
   text-shadow: 1.5px 1.5px 0 var(--ink);
-}
-
-.footer-zipstick {
-  height: 36px;
-  width: auto;
-  margin-left: 0.15rem;
-  transition: transform 0.2s cubic-bezier(0.2, 0.9, 0.3, 1.3);
-}
-
-.footer-zipstick:hover {
-  transform: rotate(9deg) scale(1.16);
 }
 
 /* --- RESPONSIVE BREAKPOINTS --- */
